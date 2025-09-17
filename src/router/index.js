@@ -1,11 +1,17 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import GetDataFromState from '@/components/GetDataFromState.vue'
 
 const routes = [
   {
     path: '/',
     name: 'home',
     component: HomeView
+  },
+  {
+    path: '/ordered',
+    name: 'ordered',
+    component: GetDataFromState
   },
   {
     path: '/about',
